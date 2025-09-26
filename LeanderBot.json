@@ -1,0 +1,15 @@
+{
+  "name": "https://github.com/leander-epsza/LeanderBot",
+  "version": "1.0",
+  "authors": [
+    "Leander"
+  ],
+  "description": "A sample bot that spins in a circles, firing hard when an enemy is detected.",
+  "homepage": "",
+  "countryCodes": [
+    "us",
+    "dk"
+  ],
+  "platform": "JVM",
+  "programmingLang": "Java 11"
+}
