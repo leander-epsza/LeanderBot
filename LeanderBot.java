@@ -9,12 +9,13 @@ import dev.robocode.tankroyale.botapi.graphics.Color;
 //
 // Continuously moves in a circle while firing at maximum power when
 // detecting enemies.
-// ------------------------------------------------------------------
-public class SpinBot extends Bot {
+// -----------------
+// -------------------------------------------------
+public class LeanderBot extends Bot {
 
     // The main method starts our bot
     public static void main(String[] args) {
-        new SpinBot().start();
+        new LeanderBot().start();
     }
 
     // Called when a new round is started -> initialize and do some movement
